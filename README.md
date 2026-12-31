@@ -59,6 +59,12 @@ Right now I'm improving Lunar Finance and learning Kotlin for Android.
 
 ## Featured projects
 
+### 🎛️ [CrowPanel Desktop Companion](https://github.com/DiegoHA17/CrowPanel-Desktop-Companion)
+
+A desktop controller built on a round screen with a dial: it launches apps, websites and shortcuts, controls volume, brightness and music, shows how the PC is doing and displays iPhone notifications. ESP32-S3 firmware, a Windows app, an iPhone app and my own 3D-printable case. Everything runs locally, with no servers.
+
+`C++` `LVGL` `.NET` `WPF` `React Native` · [Repository](https://github.com/DiegoHA17/CrowPanel-Desktop-Companion) · [Releases](https://github.com/DiegoHA17/CrowPanel-Desktop-Companion/releases)
+
 ### 🌙 [Lunar Finance](https://github.com/DiegoHA17/lunar-finance)
 
 Desktop app that turns a Notion expense database into a personal finance dashboard: rules that categorise movements, recurring payments without duplicates, PDF reports and optional local AI with Ollama. There's no server, so your data stays in your Notion. Open source, with installers for Windows and Linux.
